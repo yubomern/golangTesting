@@ -1,0 +1,4 @@
+app_name =ubi_soft_testing 
+app_version = 0.7 
+app_test= benkmark 
+app_routing = /home 
